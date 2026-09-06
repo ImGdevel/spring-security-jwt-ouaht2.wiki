@@ -1,0 +1,33 @@
+# 공식 문서와 라이브러리
+
+상위 문서: [Home](Home)
+
+확인: 2026-09-06. 명세·프레임워크·라이브러리·프로젝트 코드를 다른 근거로 취급한다.
+
+## 공식 근거
+
+| 근거 | 범위 | 연결 |
+| --- | --- | --- |
+| [Spring Security 6.5](https://docs.spring.io/spring-security/reference/6.5/index.html) | 인증·인가·보호·OAuth2 | [필터](servlet-filter-chain) |
+| [RFC 7519](https://www.rfc-editor.org/rfc/rfc7519.html) | JWT 표현·claim | [JWT](jwt-validation) |
+| [RFC 8725](https://www.rfc-editor.org/rfc/rfc8725.html) | JWT 수용 규칙 | [JWT](jwt-validation) |
+| [RFC 9700](https://www.rfc-editor.org/rfc/rfc9700.html) | OAuth 보안 기준 | [OAuth2](oauth2-oidc) |
+| [RFC 7636](https://www.rfc-editor.org/rfc/rfc7636.html) | PKCE | [OAuth2](oauth2-oidc) |
+| [OIDC Core](https://openid.net/specs/openid-connect-core-1_0.html) | 인증·ID Token | [OIDC](oauth2-oidc) |
+| [RFC 7009](https://www.rfc-editor.org/rfc/rfc7009.html) | 토큰 폐기 | [수명](token-lifecycle) |
+
+## 구현 선택지
+
+| 라이브러리·모듈 | 책임 | 상태 |
+| --- | --- | --- |
+| [JJWT 0.12.6](https://github.com/jwtk/jjwt/tree/0.12.6) | JOSE/JWT 생성·검증 | 저장소 사용, 13개 실습 |
+| [Spring OAuth2 Client](https://docs.spring.io/spring-security/reference/6.5/servlet/oauth2/login/core.html) | 외부 로그인과 클라이언트 흐름 | 저장소 사용, 연동 미실행 |
+| [Spring Resource Server](https://docs.spring.io/spring-security/reference/6.5/servlet/oauth2/resource-server/jwt.html) | Bearer 인증·decoder·권한 변환 | 비교 대상, 전환하지 않음 |
+
+Resource Server의 JWT 처리에는 resource-server와 jose 모듈이 필요하다. 기본 scope 권한 매핑과 서비스의 role claim은 같지 않으므로 변환 계약을 확인한다. JJWT를 추가했다고 OAuth2 Login 전체가 구현되는 것도 아니다.
+
+## 버전 구분
+
+프로젝트는 Boot 3.5.9, Java 21, JJWT 0.12.6을 선언한다. Spring 6.5 문서 경로는 확인 시 패치 버전이 바뀔 수 있어 프로젝트의 resolved 버전과 동일하다고 단정하지 않는다.
+
+실습은 JJWT 0.12.6과 Jackson 2.19.4를 별도 고정했다. 프로젝트 전체 BOM이나 배포 권장 버전을 정한 것이 아니다. [실습 환경](jwt-validation-labs), [프로젝트 스냅샷](project-map).
