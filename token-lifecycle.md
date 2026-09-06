@@ -1,6 +1,6 @@
 # Refresh와 로그아웃
 
-상위 문서: [인증과 프로토콜](security-fundamentals-index)
+상위 문서: [토큰 운영](token-operations-index)
 
 ## 상태 전이
 
@@ -15,6 +15,11 @@ Access 수명, Refresh 갱신 권한, 서버 폐기 기록을 따로 모델링�
 | 키 교체 | 발급·검증 키 집합 | 이전 토큰 허용 종료 |
 
 OAuth 토큰 폐기는 인가 서버의 별도 동작이며 관련 토큰 처리 정책도 정해야 한다. [RFC 7009](https://www.rfc-editor.org/rfc/rfc7009.html).
+
+## 심화 문서
+
+- [Refresh Rotation과 원자적 갱신](refresh-rotation-atomicity): 상태 모델·응답 손실·재사용.
+- [로그아웃과 폐기](logout-revocation): 세션·토큰·공급자 종료.
 
 ## Rotation과 동시성
 

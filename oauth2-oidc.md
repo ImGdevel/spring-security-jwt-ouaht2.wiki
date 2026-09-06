@@ -1,6 +1,6 @@
 # OAuth2와 OIDC
 
-상위 문서: [인증과 프로토콜](security-fundamentals-index)
+상위 문서: [OAuth 로그인](oauth-login-index)
 
 ## 역할과 토큰
 

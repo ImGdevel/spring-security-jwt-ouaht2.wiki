@@ -1,6 +1,6 @@
 # 메서드 인가와 객체 소유권
 
-상위 문서: [인증과 프로토콜](security-fundamentals-index) · 선행: [인증과 인가](authentication-authorization)
+상위 문서: [인가와 실행 경계](authorization-execution-index) · 선행: [인증과 인가](authentication-authorization)
 
 확인: 2026-09-06. Spring Security 6.5와 Spring AOP 공식 문서 기준이다. 이 페이지의 객체 소유권 시나리오는 미실행이다.
 
@@ -29,16 +29,9 @@ Spring Boot 보안 starter만으로 메서드 인가가 활성화되지는 않�
 
 기본 hasRole('USER')는 ROLE_USER authority를 찾는 편의 규칙이다. OAuth scope로 생긴 SCOPE_orders.read와 임의 role claim은 자동으로 같은 권한이 되지 않는다. 인증 단계의 권한 변환과 메서드 표현식을 대조한다. [권한 매핑](https://docs.spring.io/spring-security/reference/6.5/servlet/oauth2/resource-server/opaque-token.html).
 
-## 객체 조회 계약
+## 데이터 인가 심화
 
-다음은 애플리케이션 설계 예시다. 입력 ownerId를 그대로 신뢰하지 않고 검증된 principal의 내부 사용자 ID를 소유권 기준으로 사용한다.
-
-1. subject를 내부 사용자 ID로 매핑한다. 여러 issuer를 수용하면 subject 단독 충돌도 고려한다.
-2. 주문 ID와 현재 사용자·tenant 조건으로 조회 범위를 제한한다.
-3. 권한이 없거나 객체가 없을 때의 외부 응답 계약을 정한다. 내부 감사 기록에서는 이유를 구분한다.
-4. 쓰기 작업은 권한 확인과 변경 사이의 상태 변화도 검사한다. 필요한 경우 트랜잭션 안의 조건부 갱신으로 성공 행 수를 확인한다.
-
-목록을 전부 읽은 후 결과만 필터링하면 페이지 크기·전체 개수·집계가 의도와 어긋날 수 있다. 조회 조건과 메서드 인가를 함께 설계한다. PostAuthorize 거절은 이미 발생한 외부 메시지 발송을 취소하는 장치가 아니다.
+조회 조건·변경 경쟁·목록·캐시는 [객체 인가와 데이터 격리](object-authorization-data)로 분리했다. 여기서는 어노테이션과 호출 경계를 다룬다.
 
 ## 프록시 경계
 

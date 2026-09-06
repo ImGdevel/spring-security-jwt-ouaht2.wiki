@@ -1,6 +1,6 @@
 # OAuth 요청 결합: PKCE·state·nonce
 
-상위 문서: [인증과 프로토콜](security-fundamentals-index) · 선행: [OAuth2와 OIDC](oauth2-oidc)
+상위 문서: [OAuth 로그인](oauth-login-index) · 선행: [OAuth2와 OIDC](oauth2-oidc)
 
 확인: 2026-09-06. RFC 7636·9700, OIDC Core, Spring Security 6.5 문서 기준이다. 프로토콜 통합은 미실행이다.
 

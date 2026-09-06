@@ -1,6 +1,6 @@
 # Opaque Token과 Introspection
 
-상위 문서: [인증과 프로토콜](security-fundamentals-index) · 선행: [JWT 검증](jwt-validation), [토큰 수명](token-lifecycle)
+상위 문서: [토큰 운영](token-operations-index) · 선행: [JWT 검증](jwt-validation), [토큰 수명](token-lifecycle)
 
 확인: 2026-09-06. RFC 7662와 Spring Security 6.5 Servlet Resource Server 문서 기준이다. introspection 서버 연동은 미실행이다.
 

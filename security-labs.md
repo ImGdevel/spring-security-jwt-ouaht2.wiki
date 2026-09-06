@@ -15,6 +15,8 @@
 
 ## 후속 실증
 
+새로 분리한 [JWKS 운영](jwks-cache-operations), [데이터 인가](object-authorization-data), [Refresh 원자성](refresh-rotation-atomicity), [계정 연결](oauth-account-linking), [BFF](bff-session-architecture), [비동기 컨텍스트](security-context-async), [다중 issuer](multi-issuer-tenancy), [로그아웃](logout-revocation)은 통합 미실행이다. 각 문서의 행렬을 다음 실험 입력으로 사용한다.
+
 | 출발 문서 | 남은 질문 | 필요한 환경 |
 | --- | --- | --- |
 | [쿠키 전송](cookie-transport) | 로컬 HTTP에서 확인한 조건이 HTTPS·Secure·None에서도 어떻게 적용되는가 | HTTPS 브라우저·서로 다른 origin/site |

@@ -1,6 +1,6 @@
 # JWT 검증 계약
 
-상위 문서: [인증과 프로토콜](security-fundamentals-index)
+상위 문서: [토큰 운영](token-operations-index)
 
 ## 표현과 신뢰
 

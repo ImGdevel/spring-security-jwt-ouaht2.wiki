@@ -10,11 +10,13 @@
 ## 핵심 개념
 
 - [인증과 프로토콜 목차](security-fundamentals-index)
+- [OAuth 로그인과 계정](oauth-login-index)
+- [인가와 실행 경계](authorization-execution-index)
 
 ## 브라우저와 토큰 수명
 
 - [브라우저 보안 목차](browser-security)
-- [Refresh와 로그아웃](token-lifecycle)
+- [토큰 검증과 운영](token-operations-index)
 
 ## 코드와 실증
 

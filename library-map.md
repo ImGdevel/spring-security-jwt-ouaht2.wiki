@@ -38,6 +38,14 @@ Resource Server의 JWT 처리에는 resource-server와 jose 모듈이 필요하�
 | [Spring Method Security](https://docs.spring.io/spring-security/reference/6.5/servlet/authorization/method-security.html) · [AOP](https://docs.spring.io/spring-framework/reference/core/aop/proxying.html) | [객체 소유권](method-security-ownership) |
 | RFC 7636·9700 · OIDC Core · Spring OAuth2 Client | [요청 결합](oauth-request-binding) |
 
+## 확장 근거
+
+| 근거·구현 | 연결 |
+| --- | --- |
+| [RFC 10017](https://datatracker.ietf.org/doc/rfc10017/) · Spring OAuth2 Client | [BFF](bff-session-architecture) |
+| OIDC Claim Stability · RP-Initiated Logout | [계정 연결](oauth-account-linking), [종료 범위](logout-revocation) |
+| Spring Concurrency · Multitenancy | [비동기 컨텍스트](security-context-async), [issuer 격리](multi-issuer-tenancy) |
+
 ## 버전 구분
 
 프로젝트는 Boot 3.5.9, Java 21, JJWT 0.12.6을 선언한다. Spring 6.5 문서 경로는 확인 시 패치 버전이 바뀔 수 있어 프로젝트의 resolved 버전과 동일하다고 단정하지 않는다.

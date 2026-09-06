@@ -8,18 +8,9 @@
 ## 인증과 프로토콜
 
 - [전체 목차](security-fundamentals-index)
-- [인증과 인가](authentication-authorization)
-- [Servlet 필터 체인](servlet-filter-chain)
-- [JWT 검증 계약](jwt-validation)
-- [OAuth2와 OIDC](oauth2-oidc)
-- [Refresh와 로그아웃](token-lifecycle)
-
-## 인증 심화
-
-- [OAuth 요청 결합](oauth-request-binding)
-- [JWKS와 키 교체](jwks-key-rotation)
-- [메서드 인가와 소유권](method-security-ownership)
-- [Opaque Token과 Introspection](token-introspection)
+- [OAuth 로그인과 계정](oauth-login-index)
+- [토큰 검증과 운영](token-operations-index)
+- [인가와 실행 경계](authorization-execution-index)
 
 ## 브라우저 보안
 

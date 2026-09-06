@@ -6,6 +6,7 @@
 
 | 문서 | 내용 | 상태 |
 | --- | --- | --- |
+| [BFF와 세션 구조](bff-session-architecture) | 보관 책임·중계·CSRF | 공식 근거·설계 |
 | [쿠키 전송과 보관](cookie-transport) | 속성, refresh·CSRF 쿠키, 전송 행렬 | 공식 근거·로컬 HTTP 브라우저 실습 |
 | [Origin·Site와 CORS](cors-origin-site) | origin/site 비교, preflight, credentials | 공식 근거·서버 실습 |
 | [CSRF 토큰 저장과 전달](csrf-token-flow) | 저장소, XOR 표현, SPA와 토큰 수명 | 공식 근거·서버 실습 |
