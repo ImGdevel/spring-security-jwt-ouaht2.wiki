@@ -53,3 +53,14 @@ Resource Server의 JWT 처리에는 resource-server와 jose 모듈이 필요하�
 실습은 JJWT 0.12.6과 Jackson 2.19.4를 별도 고정했다. 프로젝트 전체 BOM이나 배포 권장 버전을 정한 것이 아니다. [실습 환경](jwt-validation-labs), [프로젝트 스냅샷](project-map).
 
 필터 실습은 Boot 3.5.9 BOM을 사용하고 resolved 결과로 Security 6.5.7, Framework 6.2.15를 확인했다. 전체 빌드 파일은 [요청 실습](filter-chain-labs)에 수록했다.
+
+## 연구와 기술 사례
+
+| 근거 | 읽을 문제 | 연결 |
+| --- | --- | --- |
+| [Zanzibar 논문](https://research.google/pubs/zanzibar-googles-consistent-global-authorization-system/) · [Authzed 기술 글](https://authzed.com/blog/new-enemies) | 권한과 데이터의 인과 순서 | [권한 신선도](permission-freshness) |
+| [Stripe 멱등성 글](https://stripe.com/blog/idempotency) | 완료 여부 불확실·중복 요청 | [Refresh 응답](refresh-response-ordering) |
+| [OWASP Logging](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html) | 감사 증거와 민감 정보 | [감사](security-audit-investigation) |
+| [OWASP 인가 테스트](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Testing_Automation_Cheat_Sheet.html) | 사용자·자원·동작 행렬 | [정책 배포](authorization-policy-rollout) |
+
+사례를 참고해 만든 정책은 [서비스 설계](service-security-design-index)에 자체 설계로 표시한다. 해당 제품 도입이나 성능 재현을 뜻하지 않는다.

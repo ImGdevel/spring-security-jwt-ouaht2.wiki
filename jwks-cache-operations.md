@@ -42,3 +42,5 @@
 키 유출 대응은 캐시가 언제 갱신되는지 기다리는 정상 교체 절차와 분리한다. 서버별 차단 정책을 배포하고 실제 거절 시점을 측정한다. 차단 후 되돌리기에는 이전 키를 무조건 다시 신뢰하는 복구를 기본값으로 삼지 않는다.
 
 선행: [키 표현·Spring 구성](jwks-key-rotation). 연결: [다중 issuer](multi-issuer-tenancy), [폐기](logout-revocation).
+
+서비스 설계 심화: [인증 의존성 장애와 재시도 예산](auth-dependency-resilience).

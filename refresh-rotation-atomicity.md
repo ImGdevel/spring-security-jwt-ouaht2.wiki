@@ -53,3 +53,5 @@ Refresh를 한 번 사용한 뒤 새 토큰으로 교체하면 이전 값의 재
 동일 refresh 두 요청의 성공 개수, 후속 세대 개수, 응답 손실 후 재시도, 사용 기록 만료 후 재사용, 저장소 중단 중 갱신, 동시 로그아웃을 확인한다. HTTP 성공 수뿐 아니라 최종 family 상태를 대조한다. 지표는 충돌 수·재사용 탐지 수·계열 폐기 수이며 토큰 원문은 기록하지 않는다.
 
 프로젝트의 현재 보장은 [서비스와 저장소](project-map)를 실행 검증한 뒤 확정한다. 연결: [수명 개요](token-lifecycle), [로그아웃과 폐기](logout-revocation), [Introspection](token-introspection).
+
+서비스 설계 심화: [응답 순서와 클라이언트 복구](refresh-response-ordering).

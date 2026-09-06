@@ -19,6 +19,10 @@
 - [Origin·Site와 CORS](cors-origin-site)
 - [CSRF 토큰 흐름](csrf-token-flow)
 
+## 서비스 설계
+
+- [사례와 세부 주제](service-security-design-index)
+
 ## 실증
 
 - [실습과 검증 목록](security-labs)

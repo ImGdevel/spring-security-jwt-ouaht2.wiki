@@ -48,3 +48,5 @@ actor_id와 tenant_id는 신뢰한 인증·인가 처리로 확정한다. 성공
 | 비동기 다운로드 | 제출 후 권한 회수·tenant 변경 |
 
 프로젝트 DB와 서비스에 적용한 결과는 아니다. 선행: [메서드 인가·프록시](method-security-ownership). 연결: [계정 식별](oauth-account-linking), [비동기 실행](security-context-async).
+
+서비스 설계 심화: [권한 회수와 데이터 일관성](permission-freshness).

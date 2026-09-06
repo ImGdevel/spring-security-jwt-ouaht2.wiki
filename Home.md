@@ -22,3 +22,4 @@
 
 - [저장소 구현 연결](project-map)
 - [실습과 검증 목록](security-labs)
+- [서비스 보안 설계와 사례](service-security-design-index)

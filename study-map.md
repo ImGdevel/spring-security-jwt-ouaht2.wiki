@@ -81,7 +81,7 @@ flowchart TD
 | 2 | [인증 컨텍스트 전파](security-context-async) | 비동기·스레드 풀, context 정리, 작업 주체 | [Spring Security](https://docs.spring.io/spring-security/reference/6.5/index.html); 비동기 실행 | 작성·실험 예정 |
 | 3 | [다중 issuer·tenant](multi-issuer-tenancy) | 신뢰 목록, decoder 선택, subject 충돌 | [JWKS](jwks-key-rotation); 격리 실패 사례 | 작성·실험 예정 |
 | 3 | Sender constrained token | DPoP·mTLS, proof와 Bearer 차이, 재전송 | [RFC 9700](https://www.rfc-editor.org/rfc/rfc9700.html); 세부 명세 조사부터 | 신규 예정 |
-| 3 | 보안 관찰과 감사 | 실패 분류, 상관관계, 토큰 마스킹, 감사 접근 | [Spring Security](https://docs.spring.io/spring-security/reference/6.5/index.html); 로그 유출·추적 검사 | 신규 예정 |
+| 3 | [보안 관찰과 감사](security-audit-investigation) | 실패 분류, 상관관계, 토큰 마스킹, 감사 접근 | OWASP·자체 설계; 로그 유출·추적 검사 | 상세 작성·실험 예정 |
 | 3 | Passkeys·MFA·계정 복구 | 등록·인증·분실, 복구 경로와 재인증 | [Spring Security](https://docs.spring.io/spring-security/reference/6.5/index.html); 전용 명세 조사부터 | 신규 예정 |
 
 후속 문서는 선행 개념, 담당 컴포넌트, 실패 조건, 구현 선택지, 반례 행렬을 포함한다. 근거가 확보되기 전에는 빈 페이지를 만들지 않는다. 주제의 목록은 여기서 관리하고, 실제 문서는 [인증 목차](security-fundamentals-index)와 [브라우저 목차](browser-security)에 배치한다.
@@ -97,3 +97,19 @@ flowchart TD
 | [원자적 갱신](refresh-rotation-atomicity) | [로그아웃](logout-revocation) | 폐기와 갱신의 경쟁 조건 |
 
 영역별 전체 문서는 [OAuth 로그인](oauth-login-index), [토큰 운영](token-operations-index), [인가 실행](authorization-execution-index)에 정리한다.
+
+## 서비스 정책으로 확장
+
+```mermaid
+flowchart LR
+    A["객체 인가"] --> B["권한 회수 일관성"]
+    C["Refresh 원자성"] --> D["응답 역전·재시도"]
+    E["메서드 인가"] --> F["정책 배포·대리 접근"]
+    B --> G["감사·사고 재구성"]
+    D --> G
+    F --> G
+    classDef primary fill:#f8fafc,stroke:#334155,color:#0f172a,stroke-width:1px
+    class A,B,C,D,E,F,G primary
+```
+
+작성한 6개와 후속 후보 12개를 합친 총 18개 주제는 [서비스 보안 설계 목차](service-security-design-index)에서 관리한다. 그래프는 작성된 설계 관계이며 실행 완료를 뜻하지 않는다.

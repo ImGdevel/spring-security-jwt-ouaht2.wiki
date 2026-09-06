@@ -51,3 +51,5 @@ Spring Boot 보안 starter만으로 메서드 인가가 활성화되지는 않�
 | 인가 직후 소유권 변경 | 쓰기 시점 경쟁 조건 검사 |
 
 기존 [필터 체인 실습](filter-chain-labs)은 URL·authority 경계를 확인했다. 이 표의 서비스 프록시·DB 소유권을 검사한 것은 아니다. 프로젝트 적용 전에는 [코드 연결](project-map)의 인가 구성과 실제 서비스 진입점을 함께 추적한다.
+
+서비스 설계 심화: [인가 정책 배포](authorization-policy-rollout).

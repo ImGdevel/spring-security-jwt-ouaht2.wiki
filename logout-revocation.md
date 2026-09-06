@@ -42,3 +42,5 @@ Spring Servlet의 OidcClientInitiatedLogoutSuccessHandler가 해당 연동 지�
 | 조작된 로그아웃 반환 URL | 등록되지 않은 외부 이동 거절 |
 
 연결: [Refresh 원자성](refresh-rotation-atomicity), [Introspection](token-introspection), [쿠키 삭제 범위](cookie-transport), [BFF](bff-session-architecture).
+
+서비스 설계 심화: [감사와 사고 재구성](security-audit-investigation).
