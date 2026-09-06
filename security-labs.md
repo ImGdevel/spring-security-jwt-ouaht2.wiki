@@ -21,6 +21,9 @@
 | [CSRF 토큰 흐름](csrf-token-flow) | 로그인·로그아웃 뒤 토큰을 언제 다시 받는가 | 실제 인증 수명 주기 |
 | [OAuth2/OIDC](oauth2-oidc) | code·state·PKCE·nonce의 불일치를 거절하는가 | 로컬 인가 서버 |
 | [토큰 수명](token-lifecycle) | 동시 refresh와 재사용 탐지가 원자적인가 | Redis와 실패 주입 |
+| [JWKS](jwks-key-rotation) | 교체·알 수 없는 kid·키 서버 중단 시 어떻게 되는가 | 원격 키 서버·캐시 계측 |
+| [객체 소유권](method-security-ownership) | 같은 역할의 타인·다른 tenant를 거절하는가 | 실제 서비스 프록시·DB |
+| [Introspection](token-introspection) | 캐시와 장애가 폐기 반영에 미치는 영향은 무엇인가 | 상태 서버·실패 주입 |
 | [프로젝트 연결](project-map) | 커스텀 필터가 표준 경로와 어떻게 다른가 | 프로젝트 HTTP 통합 |
 
 각 결과에는 버전·입력·관찰·실행 범위를 남긴다. 문서의 예제·설계를 실제 검증으로 바꾸는 기준은 [학습 방식](study-method)을 따른다.

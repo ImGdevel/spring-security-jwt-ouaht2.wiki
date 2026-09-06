@@ -32,4 +32,4 @@ JWT는 claim을 담는 형식이다. 서명된 JWS의 payload는 암호화된 �
 
 현재 provider는 HS256 발급·서명 검증을 사용하며 access/refresh를 사용자 정의 claim으로 구분한다. 조회한 validateToken에는 issuer·audience 요구가 없다. 실습의 정책은 독립 예제이며 운영 코드 변경이 아니다. [고정 커밋 코드](project-map).
 
-확장: [토큰 수명](token-lifecycle), [JWKS·키 교체](study-map), [라이브러리](library-map).
+확장: [토큰 수명](token-lifecycle), [JWKS·키 교체](jwks-key-rotation), [Introspection](token-introspection), [라이브러리](library-map).

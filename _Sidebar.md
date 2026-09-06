@@ -14,6 +14,13 @@
 - [OAuth2와 OIDC](oauth2-oidc)
 - [Refresh와 로그아웃](token-lifecycle)
 
+## 인증 심화
+
+- [OAuth 요청 결합](oauth-request-binding)
+- [JWKS와 키 교체](jwks-key-rotation)
+- [메서드 인가와 소유권](method-security-ownership)
+- [Opaque Token과 Introspection](token-introspection)
+
 ## 브라우저 보안
 
 - [전체 목차](browser-security)

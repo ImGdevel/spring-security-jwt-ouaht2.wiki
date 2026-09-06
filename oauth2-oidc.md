@@ -34,4 +34,6 @@ PKCE는 code challenge를 보내고 교환 시 verifier를 증명한다. client 
 
 공식 근거와 설정 코드 확인 단계다. 공급자 로그인·로컬 인가 서버는 미실행이다. 다음 실습은 state·PKCE·redirect URI의 단일 조건 실패부터 구성한다.
 
+심화: [PKCE·state·nonce의 요청 결합](oauth-request-binding).
+
 확장: [브라우저 보안](browser-security), [토큰 수명](token-lifecycle), [라이브러리](library-map).
