@@ -1,6 +1,6 @@
 # 인증과 인가의 경계
 
-상위 문서: [개념 연결 그래프](study-map)
+상위 문서: [인증과 프로토콜](security-fundamentals-index)
 
 ## 책임
 

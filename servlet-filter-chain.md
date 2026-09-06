@@ -1,6 +1,6 @@
 # Servlet 필터 체인
 
-상위 문서: [개념 연결 그래프](study-map)
+상위 문서: [인증과 프로토콜](security-fundamentals-index)
 
 ## 요청 경로
 

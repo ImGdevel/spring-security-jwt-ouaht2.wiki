@@ -15,6 +15,9 @@
 | [RFC 7636](https://www.rfc-editor.org/rfc/rfc7636.html) | PKCE | [OAuth2](oauth2-oidc) |
 | [OIDC Core](https://openid.net/specs/openid-connect-core-1_0.html) | 인증·ID Token | [OIDC](oauth2-oidc) |
 | [RFC 7009](https://www.rfc-editor.org/rfc/rfc7009.html) | 토큰 폐기 | [수명](token-lifecycle) |
+| [Fetch 표준](https://fetch.spec.whatwg.org/#http-cors-protocol) | CORS·credentials·preflight | [Origin·Site](cors-origin-site) |
+| [HTML 표준](https://html.spec.whatwg.org/multipage/browsers.html#origin) | origin 정의 | [Origin·Site](cors-origin-site) |
+| [Mozilla 쿠키 문서](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie) | 쿠키 속성·전송 | [쿠키 계약](cookie-transport) |
 
 ## 구현 선택지
 
