@@ -29,3 +29,5 @@ FilterChainProxy로 들어온 요청은 일치하는 SecurityFilterChain을 선�
 [필터 체인 요청 실습](filter-chain-labs)에서 표준 Resource Server의 17개 시나리오를 실행했다. permitAll 경로의 잘못된 Bearer는 401, scope 부족은 403, 인증 후 없는 경로는 404를 확인했다. 별도 공개 체인에서는 decoder가 호출되지 않았다. 대상 프로젝트의 커스텀 필터는 이 실습에 포함하지 않았다. [JJWT 실습](jwt-validation-labs)은 별도의 라이브러리 검사다.
 
 확장: [인증과 인가](authentication-authorization), [브라우저 보안](browser-security).
+
+Spring 공식 문서 정리: [핵심 동작과 구성](spring-request-authorization).

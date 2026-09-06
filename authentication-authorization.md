@@ -31,3 +31,5 @@ API에서는 인증 없음·실패와 인증 후 권한 부족을 나눠 401/403
 독립 표준 구성의 [요청 실습](filter-chain-labs)에서는 인증 없음·JWT 실패 401, scope 부족 403, 정상 주체 200을 확인했다. 표의 대상 프로젝트 동작과 객체 소유권 검사는 여전히 미실행이다.
 
 확장: [프로젝트 연결](project-map), [JWT 검증](jwt-validation), [메서드 인가](method-security-ownership), [객체 소유권](object-authorization-data).
+
+Spring 공식 문서 정리: [핵심 동작과 구성](spring-authentication-core).

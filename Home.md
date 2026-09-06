@@ -7,8 +7,9 @@
 - [공식 문서와 라이브러리](library-map)
 - [문서 구조와 관리 기준](wiki-structure)
 
-## 핵심 개념
+## Spring Security 공식 문서
 
+- [공식 문서 정리 목차](spring-security-reference)
 - [인증과 프로토콜 목차](security-fundamentals-index)
 - [OAuth 로그인과 계정](oauth-login-index)
 - [인가와 실행 경계](authorization-execution-index)

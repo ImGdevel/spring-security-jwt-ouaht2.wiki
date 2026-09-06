@@ -42,3 +42,5 @@ DelegatingSecurityContextRunnable은 작업 실행 동안 컨텍스트를 적용
 요청 로그의 사용자와 작업 로그의 사용자를 함께 비교한다. 메서드 인가 성공 여부만 보면 잘못 전달된 권한으로 우연히 성공한 경우를 놓칠 수 있다.
 
 프로젝트의 비동기 실행 구성은 아직 조사·실행하지 않았다. 연결: [메서드 인가](method-security-ownership), [객체 인가](object-authorization-data), [다중 issuer](multi-issuer-tenancy).
+
+Spring 공식 문서 정리: [핵심 동작과 구성](spring-context-session).

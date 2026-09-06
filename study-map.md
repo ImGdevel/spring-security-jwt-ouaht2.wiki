@@ -85,3 +85,5 @@ flowchart LR
 ```
 
 작성한 6개와 후속 후보 12개를 합친 총 18개 주제는 [서비스 보안 설계 목차](service-security-design-index)에서 관리한다. 그래프는 작성된 설계 관계이며 실행 완료를 뜻하지 않는다.
+
+프레임워크 자체의 구성 요소·기본 동작은 [Spring Security 공식 문서 정리](spring-security-reference)에서 먼저 확인한다. 주변 정책 설계와 공식 요약을 구분한다.

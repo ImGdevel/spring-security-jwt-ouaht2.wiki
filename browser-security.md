@@ -45,3 +45,5 @@ SecurityConfig는 CSRF를 전체 비활성화하며 stateless를 이유로 설�
 표의 프로젝트 refresh·OAuth 요청은 미실행이다. 독립 로컬 HTTP 환경의 실제 쿠키 전송과 CORS는 [브라우저 실습](cookie-browser-labs)에서 확인했다. 독립 공개 엔드포인트의 CSRF·CORS 서버 경계는 [13개 실습](csrf-cors-labs)으로 확인했다. MockMvc나 curl은 브라우저의 SameSite·CORS 동작을 대신하지 않는다.
 
 확장: [OAuth2/OIDC](oauth2-oidc), [Refresh](token-lifecycle), [BFF](study-map).
+
+Spring 공식 문서 정리: [핵심 동작과 구성](spring-exploit-protection).
