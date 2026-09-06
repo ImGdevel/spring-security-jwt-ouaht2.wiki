@@ -32,6 +32,6 @@ refresh 쿠키는 갱신 자격을 보관한다. CSRF 쿠키는 요청 위조 �
 | 발급·삭제·재발급 | 실제 cookie jar의 잔여 항목 |
 | 인증 콜백 | 리다이렉트·메서드별 쿠키 전달 |
 
-표는 미실행이다. MockMvc에 쿠키를 수동으로 넣은 성공 결과는 브라우저의 자동 전송 증거가 아니다.
+[실제 브라우저 실습](cookie-browser-labs)에서 localhost의 포트 차이, localhost와 127.0.0.1의 site 차이, credentials, Lax·Strict와 HttpOnly를 확인했다. 표의 서브도메인·Path·재발급·인증 콜백은 미실행이다. MockMvc에 쿠키를 수동으로 넣은 성공 결과는 브라우저의 자동 전송 증거가 아니다.
 
 확장: [Origin과 CORS](cors-origin-site), [CSRF](csrf-token-flow), [Refresh](token-lifecycle).

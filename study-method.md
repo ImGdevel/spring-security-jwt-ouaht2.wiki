@@ -42,4 +42,4 @@
 
 관련: [구현 연결](project-map), [공식 문서와 라이브러리](library-map).
 
-[CSRF·CORS 서버 실습](csrf-cors-labs)에서는 13개 추가 시나리오를 확인했다. 실제 브라우저 전송·refresh·OAuth 동작은 포함하지 않는다. 누적 결과와 경계는 [실습 목록](security-labs), 분류 기준은 [문서 구조](wiki-structure)에서 관리한다.
+[CSRF·CORS 서버 실습](csrf-cors-labs)에서는 13개 추가 시나리오를 확인했다. 실제 브라우저 전송·refresh·OAuth 동작은 포함하지 않는다. 별도의 [로컬 HTTP 브라우저 실습](cookie-browser-labs)에서는 버튼 검사 9개와 링크 이동 1건을 실행했다. HTTPS·refresh·OAuth 통합은 여전히 남아 있다. 누적 결과와 경계는 [실습 목록](security-labs), 분류 기준은 [문서 구조](wiki-structure)에서 관리한다.

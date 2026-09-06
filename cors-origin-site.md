@@ -27,6 +27,6 @@ Spring에서는 preflight가 인증 쿠키를 포함하지 않는 상황을 고�
 
 [서버 실습](csrf-cors-labs)은 허용 preflight 200, 미허용 origin·method 403을 확인했다. 실제 POST는 허용 origin이어도 CSRF가 없으면 403이었다. 해당 응답에는 허용 origin 헤더가 남아 있어 CORS 통과와 업무 요청 수용이 다름을 보여준다.
 
-이 결과는 Spring 서버 동작이다. 실제 브라우저의 preflight 발생·캐시·응답 접근·쿠키 첨부는 미검증이다.
+이 결과는 Spring 서버 동작이다. 별도의 [브라우저 실습](cookie-browser-labs)에서는 preflight 발생·응답 접근·쿠키 첨부를 로컬 HTTP 환경에서 확인했다. 단순 POST는 CORS 응답 접근이 실패해도 서버 상태를 바꿨고, 거절된 preflight 뒤에는 POST가 없었다. preflight 캐시와 프로젝트 통합은 미검증이다.
 
 확장: [쿠키](cookie-transport), [CSRF](csrf-token-flow), [실습 목록](security-labs).

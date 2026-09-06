@@ -17,7 +17,7 @@
 
 - [인증과 프로토콜](security-fundamentals-index): 인증·인가, 필터, JWT, OAuth2/OIDC, 토큰 수명.
 - [브라우저 보안](browser-security): 쿠키 전송, origin/site, CORS, CSRF.
-- [실습과 검증](security-labs): 환경별 실행 목록과 남은 경계.
+- [실습과 검증](security-labs): 라이브러리 단독 → Spring 서버 → 실제 브라우저 순서의 실행 목록과 남은 경계. [서버 실습](csrf-cors-labs)과 [브라우저 실습](cookie-browser-labs)은 서로 다른 경계를 담당한다.
 - [학습 그래프](study-map): 분야를 가로지르는 관계와 확장 우선순위.
 
 기존 slug는 유지한다. 다른 목차에서도 찾을 수 있는 문서는 본문을 복제하지 않고 링크한다. 계획만 있는 키워드는 그래프에 두고, 독립적인 설명·근거·검증 질문이 생겼을 때 페이지로 만든다.

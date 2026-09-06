@@ -9,6 +9,7 @@
 | [JJWT 검증](jwt-validation-labs) | JJWT 0.12.6, 고정 시계 | 13개 검사 | HTTP, 프로젝트 필터 |
 | [필터 체인 요청](filter-chain-labs) | Security 6.5.7, MockMvc, RS256 | 17개 요청 시나리오, JUnit 1개 | 네트워크·프로젝트 커스텀 필터 |
 | [CSRF와 CORS 서버 경계](csrf-cors-labs) | Security 6.5.7, 실제 쿠키 저장소·MockMvc | 13개 시나리오, JUnit 1개 | 실제 브라우저의 쿠키 전송 |
+| [실제 브라우저 쿠키·CORS](cookie-browser-labs) | Chromium, 로컬 HTTP 두 포트·두 host | 버튼 검사 9개·링크 이동 1건 | HTTPS·OAuth·프로젝트 refresh |
 
 개수는 각 실습의 검사 단위를 따른다. 서로 다른 단위를 합쳐 전체 테스트 수로 표시하지 않는다.
 
@@ -16,7 +17,7 @@
 
 | 출발 문서 | 남은 질문 | 필요한 환경 |
 | --- | --- | --- |
-| [쿠키 전송](cookie-transport) | SameSite와 credentials가 실제로 쿠키를 보내는가 | HTTPS 브라우저·서로 다른 origin/site |
+| [쿠키 전송](cookie-transport) | 로컬 HTTP에서 확인한 조건이 HTTPS·Secure·None에서도 어떻게 적용되는가 | HTTPS 브라우저·서로 다른 origin/site |
 | [CSRF 토큰 흐름](csrf-token-flow) | 로그인·로그아웃 뒤 토큰을 언제 다시 받는가 | 실제 인증 수명 주기 |
 | [OAuth2/OIDC](oauth2-oidc) | code·state·PKCE·nonce의 불일치를 거절하는가 | 로컬 인가 서버 |
 | [토큰 수명](token-lifecycle) | 동시 refresh와 재사용 탐지가 원자적인가 | Redis와 실패 주입 |
