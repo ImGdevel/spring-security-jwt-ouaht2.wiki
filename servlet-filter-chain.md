@@ -26,6 +26,6 @@ FilterChainProxy로 들어온 요청은 일치하는 SecurityFilterChain을 선�
 
 공개·보호·존재하지 않는 경로, 잘못된 서명, refresh의 access 사용, 권한 부족을 나눠 검사한다. principal을 직접 주입한 테스트는 토큰 검증을 우회할 수 있으므로 실제 서명 토큰 검사와 구분한다.
 
-현재는 공식 근거·코드 확인 단계다. [JJWT 실습](jwt-validation-labs)은 필터 통합 테스트가 아니다.
+[필터 체인 요청 실습](filter-chain-labs)에서 표준 Resource Server의 17개 시나리오를 실행했다. permitAll 경로의 잘못된 Bearer는 401, scope 부족은 403, 인증 후 없는 경로는 404를 확인했다. 별도 공개 체인에서는 decoder가 호출되지 않았다. 대상 프로젝트의 커스텀 필터는 이 실습에 포함하지 않았다. [JJWT 실습](jwt-validation-labs)은 별도의 라이브러리 검사다.
 
 확장: [인증과 인가](authentication-authorization), [브라우저 보안](browser-security).

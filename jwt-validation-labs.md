@@ -162,6 +162,6 @@ ALL 13 CHECKS PASSED
 
 검사한 것은 라이브러리의 파싱·서명·claim 조건과 작은 애플리케이션 정책이다. 대상 프로젝트의 JwtAuthenticationFilter, HTTP 401/403, OAuth 콜백, Redis 폐기, 쿠키·CSRF, 원격 JWKS는 미검증이다.
 
-현재 예제의 키는 HS256용이며 다른 서명 알고리즘 조합을 통한 혼동 테스트도 포함하지 않았다. 다음 단계는 [필터 체인](servlet-filter-chain)에서 실제 서명 토큰을 넣고 인가 결과까지 검사하는 것이다.
+현재 예제의 키는 HS256용이며 다른 서명 알고리즘 조합을 통한 혼동 테스트도 포함하지 않았다. 후속 [필터 체인 요청 실습](filter-chain-labs)에서는 RS256 토큰과 표준 Resource Server를 사용해 인가·MVC 응답까지 17개 시나리오를 검사했다.
 
 관련: [JWT 검증](jwt-validation), [구현 연결](project-map), [학습 그래프](study-map).

@@ -21,3 +21,4 @@
 
 - [프로젝트 코드 연결](project-map)
 - [JJWT 검증 실습](jwt-validation-labs)
+- [필터 체인 요청 검증](filter-chain-labs)

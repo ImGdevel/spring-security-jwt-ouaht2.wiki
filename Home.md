@@ -22,3 +22,4 @@
 
 - [저장소 구현 연결](project-map)
 - [JJWT 검증 실습](jwt-validation-labs)
+- [필터 체인과 JWT 요청 검증](filter-chain-labs)

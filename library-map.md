@@ -22,7 +22,7 @@
 | --- | --- | --- |
 | [JJWT 0.12.6](https://github.com/jwtk/jjwt/tree/0.12.6) | JOSE/JWT 생성·검증 | 저장소 사용, 13개 실습 |
 | [Spring OAuth2 Client](https://docs.spring.io/spring-security/reference/6.5/servlet/oauth2/login/core.html) | 외부 로그인과 클라이언트 흐름 | 저장소 사용, 연동 미실행 |
-| [Spring Resource Server](https://docs.spring.io/spring-security/reference/6.5/servlet/oauth2/resource-server/jwt.html) | Bearer 인증·decoder·권한 변환 | 비교 대상, 전환하지 않음 |
+| [Spring Resource Server](https://docs.spring.io/spring-security/reference/6.5/servlet/oauth2/resource-server/jwt.html) | Bearer 인증·decoder·권한 변환 | [독립 구성 17개 시나리오](filter-chain-labs), 프로젝트 전환 없음 |
 
 Resource Server의 JWT 처리에는 resource-server와 jose 모듈이 필요하다. 기본 scope 권한 매핑과 서비스의 role claim은 같지 않으므로 변환 계약을 확인한다. JJWT를 추가했다고 OAuth2 Login 전체가 구현되는 것도 아니다.
 
@@ -31,3 +31,5 @@ Resource Server의 JWT 처리에는 resource-server와 jose 모듈이 필요하�
 프로젝트는 Boot 3.5.9, Java 21, JJWT 0.12.6을 선언한다. Spring 6.5 문서 경로는 확인 시 패치 버전이 바뀔 수 있어 프로젝트의 resolved 버전과 동일하다고 단정하지 않는다.
 
 실습은 JJWT 0.12.6과 Jackson 2.19.4를 별도 고정했다. 프로젝트 전체 BOM이나 배포 권장 버전을 정한 것이 아니다. [실습 환경](jwt-validation-labs), [프로젝트 스냅샷](project-map).
+
+필터 실습은 Boot 3.5.9 BOM을 사용하고 resolved 결과로 Security 6.5.7, Framework 6.2.15를 확인했다. 전체 빌드 파일은 [요청 실습](filter-chain-labs)에 수록했다.

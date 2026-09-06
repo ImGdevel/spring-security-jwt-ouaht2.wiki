@@ -13,6 +13,7 @@ flowchart TD
     D --> F["세션·쿠키·CSRF"]
     E --> F
     C --> G["JJWT 검증 실습"]
+    B --> L["필터 체인 요청 검증"]
     C --> H["JWKS와 키 교체"]
     D --> I["PKCE·state·nonce"]
     E --> J["원자성·재사용 탐지"]
@@ -21,7 +22,7 @@ flowchart TD
     classDef accent fill:#dbeafe,stroke:#1d4ed8,color:#1e3a8a,stroke-width:1px
     classDef note fill:#eff6ff,stroke:#60a5fa,color:#1e3a8a,stroke-dasharray:3 2
     class A,B,C,D,E,F primary
-    class G accent
+    class G,L accent
     class H,I,J,K note
 ```
 
@@ -35,6 +36,7 @@ flowchart TD
 | [JWT](jwt-validation) → [Refresh·로그아웃](token-lifecycle) | 유효한 토큰의 수명과 폐기 | 문서 |
 | [Refresh](token-lifecycle) → [브라우저 보안](browser-security) | 쿠키 자동 전송 조건 | 문서 |
 | [JWT](jwt-validation) → [실습](jwt-validation-labs) | 서명과 claim 정책을 반례로 확인 | 13개 실행 |
+| [필터 체인](servlet-filter-chain) → [요청 실습](filter-chain-labs) | 실제 Bearer 검증과 인가·MVC 응답 연결 | MockMvc 17개 시나리오 |
 | JWT → JWKS | 키 분배·교체·캐시·장애 | 심화 예정 |
 | OAuth2/OIDC → PKCE·state·nonce | 서로 다른 요청 결합 조건 | 기초 작성, 실습 예정 |
 | Refresh → 원자성·재사용 탐지 | 동시에 두 번 사용한 토큰의 처리 | 설계만 |
@@ -44,7 +46,7 @@ flowchart TD
 
 | 순위 | 키워드 | 질문 | 필요한 실증 |
 | --- | --- | --- | --- |
-| 1 | FilterChain, EntryPoint, DeniedHandler | 익명과 권한 부족을 어떻게 구분하는가 | HTTP 401/403 및 성공 |
+| 1 | FilterChain, EntryPoint, DeniedHandler | 익명과 권한 부족을 어떻게 구분하는가 | [표준 경로 17개 실행](filter-chain-labs), 프로젝트 커스텀 경로 비교는 남음 |
 | 2 | CSRF, SameSite, CORS, Origin | refresh 쿠키가 언제 전송되는가 | 서로 다른 origin/site의 브라우저 요청 |
 | 3 | PKCE, state, nonce, redirect URI | 콜백과 시작 요청을 어떻게 연결하는가 | 로컬 인가 서버의 불일치·재사용 거절 |
 | 4 | Rotation, token family, 원자적 갱신 | 같은 refresh를 동시에 쓰면 무엇이 남는가 | Redis 동시 요청·장애·재시도 |

@@ -28,4 +28,6 @@ API에서는 인증 없음·실패와 인증 후 권한 부족을 나눠 401/403
 
 표는 저장소 HTTP 실행 결과가 아니다. [필터 체인](servlet-filter-chain) 테스트로 이어질 계약이다. 토큰 role을 principal로 바꾸는 것과 데이터 소유권 검사는 별개다.
 
+독립 표준 구성의 [요청 실습](filter-chain-labs)에서는 인증 없음·JWT 실패 401, scope 부족 403, 정상 주체 200을 확인했다. 표의 대상 프로젝트 동작과 객체 소유권 검사는 여전히 미실행이다.
+
 확장: [프로젝트 연결](project-map), [JWT 검증](jwt-validation), [Method Security·RBAC·ABAC](study-map).
