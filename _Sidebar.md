@@ -31,6 +31,7 @@
 - [필터 체인 요청 검증](filter-chain-labs)
 - [CSRF·CORS 서버 검증](csrf-cors-labs)
 - [실제 브라우저 쿠키 검증](cookie-browser-labs)
+- [비동기 컨텍스트 검증](security-context-labs)
 
 ## 문서 관리
 
